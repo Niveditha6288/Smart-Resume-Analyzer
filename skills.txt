@@ -1,0 +1,14 @@
+python,3
+sql,2
+machine learning,4
+deep learning,4
+data analysis,3
+communication,1
+problem solving,2
+teamwork,1
+leadership,1
+git,2
+linux,2
+c,2
+c++,2
+java,2

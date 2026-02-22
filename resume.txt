@@ -1,0 +1,3 @@
+I am a Computer Science student.
+I have experience in Python, SQL and Git.
+I also have strong communication and teamwork skills.
